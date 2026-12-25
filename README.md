@@ -20,15 +20,34 @@ Keeps job and internship applications in one place.
 
 <br clear="both">
 
-### More projects
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/ZeynepSelinBuyruk/Credit-Card-Fraud-Detection-Ensemble-Learning"><img src="https://raw.githubusercontent.com/ZeynepSelinBuyruk/Credit-Card-Fraud-Detection-Ensemble-Learning/main/images/xgboost-thresholds.png" width="100%" alt="Chart from the notebook: precision rises and recall falls slowly as the decision threshold goes up"></a>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/ZeynepSelinBuyruk/todo_app"><img src="https://raw.githubusercontent.com/ZeynepSelinBuyruk/todo_app/main/screenshots/todo.light5.png" width="37%" alt="Todo App in light mode"></a>
+      &nbsp;
+      <a href="https://github.com/ZeynepSelinBuyruk/todo_app"><img src="https://raw.githubusercontent.com/ZeynepSelinBuyruk/todo_app/main/screenshots/todo.dark.png" width="37%" alt="Todo App in dark mode"></a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <b><a href="https://github.com/ZeynepSelinBuyruk/Credit-Card-Fraud-Detection-Ensemble-Learning">Credit Card Fraud Detection</a></b> compares four ensemble models on 284,807 transactions.
+      <br><br>
+      <code>Python</code> <code>scikit-learn</code> <code>XGBoost</code>
+    </td>
+    <td valign="top">
+      <b><a href="https://github.com/ZeynepSelinBuyruk/todo_app">Todo App</a></b> is a mobile task manager with categories, search and dark mode.
+      <br><br>
+      <code>React Native</code> <code>Expo</code>
+    </td>
+  </tr>
+</table>
 
-**[Credit Card Fraud Detection](https://github.com/ZeynepSelinBuyruk/Credit-Card-Fraud-Detection-Ensemble-Learning)** compares four ensemble models on 284,807 transactions.<br>
-`Python` `scikit-learn` `XGBoost`
+### Group projects
 
-**[Todo App](https://github.com/ZeynepSelinBuyruk/todo_app)** is a mobile task manager with categories, search and dark mode.<br>
-`React Native` `Expo`
-
-**[RelayHub](https://github.com/ahsennnokyayy/relayhub)** is a real-time chat for a local network. In a group project, I worked on message validation, rate limiting and user roles.<br>
+**[RelayHub](https://github.com/ahsennnokyayy/relayhub)** is a real-time chat for a local network. I worked on message validation, rate limiting and user roles.<br>
 `Python` `TCP sockets`
 
 **[Clinical Risk Calculator](https://github.com/Damla-Demirbilek/SE309-Interactive-Clinical-Risk-Calculator)** is an educational web app around a machine learning model. It checks the input and charts what drove each result. In a team of four, I built the [app](https://se309-heart-risk.streamlit.app/) and its input validation.<br>
