@@ -14,7 +14,7 @@ Computer Engineering student. I build full-stack web apps, mobile apps and machi
 Keeps job and internship applications in one place, with a history of every status change and response and interview rates.
 
 **Company portal** (private)<br>
-A website and portal for an electrical services company, with separate views for managers, staff and customers. It covers jobs, payments and leave requests.
+A website and portal for a service company, with separate views for managers, staff and customers. It covers jobs, payments and leave requests.
 
 **[Mini SIEM](https://github.com/ZeynepSelinBuyruk/mini-siem)**<br>
 A small threat detection tool. It reads SSH, web and firewall logs, applies detection rules mapped to MITRE ATT&CK and shows the alerts in a web dashboard.
