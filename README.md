@@ -13,6 +13,9 @@ Computer Engineering student. I build full-stack web apps, mobile apps and machi
 **[Job Tracker](https://github.com/ZeynepSelinBuyruk/job-tracker-api)**<br>
 Keeps job and internship applications in one place, with a history of every status change and response and interview rates.
 
+**[Mini SIEM](https://github.com/ZeynepSelinBuyruk/mini-siem)**<br>
+A small threat detection tool. It reads SSH, web and firewall logs, applies detection rules mapped to MITRE ATT&CK and shows the alerts in a web dashboard.
+
 **[Credit Card Fraud Detection](https://github.com/ZeynepSelinBuyruk/Credit-Card-Fraud-Detection-Ensemble-Learning)**<br>
 Compares four ensemble models on 284,807 transactions. The best one caught 81 of 98 frauds with 10 false alarms.
 
