@@ -4,8 +4,8 @@ Computer Engineering student. I build full-stack web apps, mobile apps and machi
 
 [LinkedIn](https://www.linkedin.com/in/zeynep-selin-buyruk111) · [zeynepselinbuyruk@gmail.com](mailto:zeynepselinbuyruk@gmail.com)
 
-**Web:** C#, ASP.NET Core, JavaScript, TypeScript, React, PostgreSQL<br>
-**Mobile:** React Native, Expo<br>
+**Web:** C#, ASP.NET Core, JavaScript, TypeScript, React, Node.js, PostgreSQL<br>
+**Mobile:** React Native, Expo ([Todo App](https://github.com/ZeynepSelinBuyruk/todo_app))<br>
 **Data:** Python, scikit-learn, XGBoost
 
 ### Projects
@@ -13,14 +13,14 @@ Computer Engineering student. I build full-stack web apps, mobile apps and machi
 **[Job Tracker](https://github.com/ZeynepSelinBuyruk/job-tracker-api)**<br>
 Keeps job and internship applications in one place, with a history of every status change and response and interview rates.
 
+**Company portal** (private)<br>
+A website and portal for an electrical services company, with separate views for managers, staff and customers. It covers jobs, payments and leave requests.
+
 **[Mini SIEM](https://github.com/ZeynepSelinBuyruk/mini-siem)**<br>
 A small threat detection tool. It reads SSH, web and firewall logs, applies detection rules mapped to MITRE ATT&CK and shows the alerts in a web dashboard.
 
 **[Credit Card Fraud Detection](https://github.com/ZeynepSelinBuyruk/Credit-Card-Fraud-Detection-Ensemble-Learning)**<br>
 Compares four ensemble models on 284,807 transactions. The best one caught 81 of 98 frauds with 10 false alarms.
-
-**[Todo App](https://github.com/ZeynepSelinBuyruk/todo_app)**<br>
-A mobile task manager with categories, search and dark mode.
 
 **[RelayHub](https://github.com/ahsennnokyayy/relayhub)**<br>
 A real-time chat for a local network. In a group project, I worked on message validation, rate limiting and user roles.
