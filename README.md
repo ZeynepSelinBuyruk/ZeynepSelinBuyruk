@@ -6,15 +6,21 @@ Computer Engineering student. I build full-stack web apps, mobile apps and machi
 
 <br>
 
-<a href="https://github.com/ZeynepSelinBuyruk/job-tracker-api">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZeynepSelinBuyruk/job-tracker-api/main/docs/images/applications-dark.png">
-    <img src="https://raw.githubusercontent.com/ZeynepSelinBuyruk/job-tracker-api/main/docs/images/applications.png" width="100%" alt="Job Tracker: totals, a monthly chart and a list of applications with their status">
-  </picture>
-</a>
+<a href="https://github.com/ZeynepSelinBuyruk/job-tracker-api"><img align="right" width="52%" src="https://raw.githubusercontent.com/ZeynepSelinBuyruk/job-tracker-api/main/docs/images/applications-dark.png" alt="Job Tracker: totals, a monthly chart and a list of applications with their status"></a>
 
-**[Job Tracker](https://github.com/ZeynepSelinBuyruk/job-tracker-api)** keeps job and internship applications in one place, with a history of every status change and response and interview rates.<br>
+### [Job Tracker](https://github.com/ZeynepSelinBuyruk/job-tracker-api)
+
+Keeps job and internship applications in one place.
+
+- A history of every status change
+- Response and interview rates
+- Search, filters and a dark theme
+
 `C#` `ASP.NET Core` `PostgreSQL` `React` `TypeScript`
+
+<br clear="both">
+
+### More projects
 
 **[Credit Card Fraud Detection](https://github.com/ZeynepSelinBuyruk/Credit-Card-Fraud-Detection-Ensemble-Learning)** compares four ensemble models on 284,807 transactions.<br>
 `Python` `scikit-learn` `XGBoost`
@@ -30,7 +36,4 @@ Computer Engineering student. I build full-stack web apps, mobile apps and machi
 
 <br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZeynepSelinBuyruk/ZeynepSelinBuyruk/output/pacman-dark.svg">
-  <img src="https://raw.githubusercontent.com/ZeynepSelinBuyruk/ZeynepSelinBuyruk/output/pacman-light.svg" width="100%" alt="Pac-Man eating my contribution graph while the ghosts chase it">
-</picture>
+<img src="https://raw.githubusercontent.com/ZeynepSelinBuyruk/ZeynepSelinBuyruk/output/pacman-dark.svg" width="100%" alt="Pac-Man eating my contribution graph while the ghosts chase it">
