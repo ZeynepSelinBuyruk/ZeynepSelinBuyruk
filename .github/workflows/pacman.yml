@@ -1,0 +1,35 @@
+name: Pac-Man
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # every night
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Draw the game
+        run: |
+          npm install --no-save --ignore-scripts pacman-contribution-graph@5.5.2
+          node .github/pacman.mjs
+
+      - name: Save the images to the output branch
+        working-directory: dist
+        run: |
+          git init --quiet --initial-branch output
+          git add .
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit --quiet --message "Update Pac-Man"
+          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
