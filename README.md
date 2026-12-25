@@ -1,19 +1,36 @@
-## Hi there! I'm Zeynep Selin Buyruk! 
+# Zeynep Selin Buyruk
 
-Hello! I'm Zeynep Selin Buyruk, a 4th-year (senior) Computer Engineering student. I'm focused on developing myself in the software world, with a particular interest in frontend technologies. In addition, I'm working on improving myself in areas like data analysis and also striving to advance in backend development.
+Computer Engineering student. I build full-stack web apps, mobile apps and machine learning projects.
 
-##  My Interests and Areas of Expertise
+[LinkedIn](https://www.linkedin.com/in/zeynep-selin-buyruk111) · [zeynepselinbuyruk@gmail.com](mailto:zeynepselinbuyruk@gmail.com)
 
-- **Frontend Development**: Creating user-friendly interfaces using technologies like HTML, CSS, JavaScript, and React.
-- **Backend Development**: Developing server-side applications with tools like Node.js and Express.js.
-- **Data Analysis**: Processing, analyzing, and visualizing data using Python.
-- **Programming Languages**: I'm working on specializing in JavaScript and Python. I'm also learning general software engineering principles.
+<br>
 
-##  Education
+<a href="https://github.com/ZeynepSelinBuyruk/job-tracker-api">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZeynepSelinBuyruk/job-tracker-api/main/docs/images/applications-dark.png">
+    <img src="https://raw.githubusercontent.com/ZeynepSelinBuyruk/job-tracker-api/main/docs/images/applications.png" width="100%" alt="Job Tracker: totals, a monthly chart and a list of applications with their status">
+  </picture>
+</a>
 
-- **University**: Computer Engineering, 4th Year (Senior) Student
+**[Job Tracker](https://github.com/ZeynepSelinBuyruk/job-tracker-api)** keeps job and internship applications in one place, with a history of every status change and response and interview rates.<br>
+`C#` `ASP.NET Core` `PostgreSQL` `React` `TypeScript`
 
-##  Contact
+**[Credit Card Fraud Detection](https://github.com/ZeynepSelinBuyruk/Credit-Card-Fraud-Detection-Ensemble-Learning)** compares four ensemble models on 284,807 transactions.<br>
+`Python` `scikit-learn` `XGBoost`
 
-- **LinkedIn**: [linkedin.com/in/zeynep-selin-buyruk111](https://www.linkedin.com/in/zeynep-selin-buyruk111)
-- **Email**: zeynepselinbuyruk@gmail.com
+**[Todo App](https://github.com/ZeynepSelinBuyruk/todo_app)** is a mobile task manager with categories, search and dark mode.<br>
+`React Native` `Expo`
+
+**[RelayHub](https://github.com/ahsennnokyayy/relayhub)** is a real-time chat for a local network. In a group project, I worked on message validation, rate limiting and user roles.<br>
+`Python` `TCP sockets`
+
+**[Clinical Risk Calculator](https://github.com/Damla-Demirbilek/SE309-Interactive-Clinical-Risk-Calculator)** is an educational web app around a machine learning model. It checks the input and charts what drove each result. In a team of four, I built the [app](https://se309-heart-risk.streamlit.app/) and its input validation.<br>
+`Python` `Streamlit`
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZeynepSelinBuyruk/ZeynepSelinBuyruk/output/pacman-dark.svg">
+  <img src="https://raw.githubusercontent.com/ZeynepSelinBuyruk/ZeynepSelinBuyruk/output/pacman-light.svg" width="100%" alt="Pac-Man eating my contribution graph while the ghosts chase it">
+</picture>
