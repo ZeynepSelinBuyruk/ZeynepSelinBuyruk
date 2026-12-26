@@ -1,8 +1,6 @@
 name: Pac-Man
 
 on:
-  schedule:
-    - cron: "17 3 * * *" # every night
   workflow_dispatch:
   push:
     branches: [main]
@@ -14,8 +12,6 @@ jobs:
   draw:
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    env:
-      GITHUB_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -28,6 +24,8 @@ jobs:
 
       - name: Save the images to the output branch
         working-directory: dist
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           git init --quiet --initial-branch output
           git add .

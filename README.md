@@ -30,5 +30,5 @@ An educational web app around a machine learning model. In a team of four, I bui
 
 <br>
 
-<img src="https://raw.githubusercontent.com/ZeynepSelinBuyruk/ZeynepSelinBuyruk/output/pacman-dark.svg" width="100%" alt="Pac-Man eating my contribution graph while the ghosts chase it">
+<img src="https://raw.githubusercontent.com/ZeynepSelinBuyruk/ZeynepSelinBuyruk/output/pacman-dark.svg" width="100%" alt="Pac-Man clearing a green board while the ghosts chase it">
 
